@@ -1,4 +1,4 @@
-# Modular Architecture App Assignment
+# Modular Architecture App
 
 A **modular Android app** built with **Jetpack Compose**, **Hilt**, **Coroutines** following modern Android development best practices.
 
