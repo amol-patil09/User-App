@@ -1,0 +1,3 @@
+toml
+androidx-compose-ui-test-junit4 = { group = "<selection>androidx.compose.ui</selection>", name = "ui-test-junit4" }
+    
