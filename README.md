@@ -9,7 +9,7 @@ The app displays a list of users fetched from a sample REST API and allows viewi
 ##  Demo Video
 
 > ▶️ Watch the demo video here:
-https://github.com/user-attachments/assets/91f3ec5b-8236-4e5f-8eb4-e6829dd0ff48
+> https://github.com/user-attachments/assets/91f3ec5b-8236-4e5f-8eb4-e6829dd0ff48
 
 ---
 
@@ -26,11 +26,11 @@ https://github.com/user-attachments/assets/91f3ec5b-8236-4e5f-8eb4-e6829dd0ff48
 |-------|----------------------|----------|
 | **UI** | Jetpack Compose | Declarative UI |
 | **DI** | Hilt | Dependency injection |
-| **Async / State** | Kotlin Coroutines |
+| **Async** | Kotlin Coroutines |
 | **Network** | Retrofit + Gson Converter | REST API calls |
 | **Image Loading** | Coil Compose | Load user photos |
 | **Architecture** | Clean Modular Architecture | Separation of concerns |
-| **Testing** | JUnit4, Mockito, Coroutine Test | Unit testing for core and feature modules |
+| **Testing** | Mockito, Coroutine Test | Unit testing for core and feature modules |
 | **Navigation** | Compose Navigation | In-app navigation |
 
 ---
