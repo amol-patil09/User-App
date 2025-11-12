@@ -13,13 +13,6 @@ The app displays a list of users fetched from a sample REST API and allows viewi
 
 ---
 
-##  Features
-
-- Fetches user list from API (`https://fake-json-api.mock.beeceptor.com/users`)
-- Includes **unit tests** for ViewModels, Repositories, and UseCases
-
----
-
 ##  Technologies Used
 
 | Layer | Technology / Library | Purpose |
