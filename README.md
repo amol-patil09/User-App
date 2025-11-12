@@ -8,8 +8,8 @@ The app displays a list of users fetched from a sample REST API and allows viewi
 
 ##  Demo Video
 
-> ▶️ Watch the demo video here:  
-https://github.com/amol-patil09/User-App/blob/main/docs/user-app-demo.mp4
+> ▶️ Watch the demo video here:
+https://github.com/user-attachments/assets/91f3ec5b-8236-4e5f-8eb4-e6829dd0ff48
 
 ---
 
