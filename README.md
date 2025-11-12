@@ -9,7 +9,7 @@ The app displays a list of users fetched from a sample REST API and allows viewi
 ##  Demo Video
 
 > ▶️ Watch the demo video here:  
-> https://github.com/amol-patil09/ModularAppAssignment/blob/main/docs/demo.mp4
+
 
 ---
 
@@ -24,13 +24,13 @@ The app displays a list of users fetched from a sample REST API and allows viewi
 
 | Layer | Technology / Library | Purpose |
 |-------|----------------------|----------|
-| **UI** | [Jetpack Compose](https://developer.android.com/jetpack/compose) | Declarative UI |
-| **DI** | [Hilt](https://developer.android.com/training/dependency-injection/hilt-android) | Dependency injection |
-| **Async / State** | [Kotlin Coroutines](https://kotlinlang.org/docs/coroutines-overview.html), `StateFlow` | Async + Reactive State |
-| **Network** | [Retrofit](https://square.github.io/retrofit/) + Gson Converter | REST API calls |
-| **Image Loading** | [Coil Compose](https://coil-kt.github.io/coil/compose/) | Load user photos |
+| **UI** | Jetpack Compose | Declarative UI |
+| **DI** | Hilt | Dependency injection |
+| **Async / State** | Kotlin Coroutines |
+| **Network** | Retrofit + Gson Converter | REST API calls |
+| **Image Loading** | Coil Compose | Load user photos |
 | **Architecture** | Clean Modular Architecture | Separation of concerns |
 | **Testing** | JUnit4, Mockito, Coroutine Test | Unit testing for core and feature modules |
-| **Navigation** | [Compose Navigation](https://developer.android.com/jetpack/compose/navigation) | In-app navigation |
+| **Navigation** | Compose Navigation | In-app navigation |
 
 ---
