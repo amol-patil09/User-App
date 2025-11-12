@@ -9,7 +9,7 @@ The app displays a list of users fetched from a sample REST API and allows viewi
 ##  Demo Video
 
 > ▶️ Watch the demo video here:  
-https://github.com/amol-patil09/User-App/blob/main/docs/demo.webm
+https://github.com/amol-patil09/User-App/blob/main/docs/user-app-demo.webm
 
 ---
 
